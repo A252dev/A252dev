@@ -1,6 +1,7 @@
 # Software Engineer
 
 [![GitHub followers](https://img.shields.io/github/followers/A252dev?label=Follow&style=social)](https://github.com/A252dev)
+
 ## About Me
 
 I love computers and bicycles.
@@ -20,3 +21,7 @@ I love computers and bicycles.
 - [TGShop](https://github.com/A252dev/TGShop) is a shop bot in Telegram.
 
 - [NgUfo](https://github.com/A252dev/NgUfo) is a front-end of payment system.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/A252dev/A252dev/snake-output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
+</div>
